@@ -24,7 +24,7 @@
 │   ├── 02_lam_sach_du_lieu.ipynb     # raw → df_raw
 │   ├── 02_lam_sach_du_lieu_2.ipynb   # df_raw → df_clean (+ bảng kiểm toán)
 │   ├── 03_phan_tich_kham_pha_eda.ipynb   # co file xu ly ngoai lai, 1 file df_bt3
-│   └── 04_xay_dung_mo_hinh.ipynb         # Bài tập 4 (đang làm)
+│   └── 04_xay_dung_mo_hinh.ipynb         # Bài tập 4 
 ├── reports/figures/
 └── src/
     ├── utils.py
@@ -78,8 +78,8 @@ Chi tiết từng bước và lý do: `docs/Data_Dictionary_Nhom7_8.pdf`, mục 
 | Thành viên | MSSV | Phụ trách chính |
 |---|---|---|
 | Trần Thị Ngọc Ánh | 24639511 | 5W1H, EDA, đánh giá mô hình, slide, ghi chú AI |
-| Nguyễn Bá Công | 24689091 | Cào batdongsan/chotot, làm sạch, mô hình, slide |
-| Hà Trọng Hữu Duy | 24702061 | Cào CafeLand, pipeline làm sạch, so sánh mô hình, slide |
+| Nguyễn Bá Công | 24702061 | Cào batdongsan/chotot, làm sạch, mô hình, slide |
+| Hà Trọng Hữu Duy | 24689091 | Cào CafeLand, pipeline làm sạch, so sánh mô hình, slide |
 | Lê Anh Duy | 24681951 | Khung báo cáo, insight, mô hình |
 | Nguyễn Thị Trâm | 24689661 | Project Charter, GitHub, EDA, README |
 | Văn Tường Vy | 24648771 | Khung báo cáo, slide, insight, mô hình |
